@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Notes — A Photo Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="image.css">
+</head>
+<body>
+
+<header class="site">
+  <p class="eyebrow">Field Notes / Vol. 04</p>
+  <h1>A Wandering<br><em>Photo Log</em></h1>
+  <p class="sub">Twenty frames pulled from the archive — nature, city streets, faces, and shapes that didn't fit anywhere else. Filter by category or click any plate to step through the full sequence.</p>
+</header>
+
+<nav class="filters" id="filters"></nav>
+
+<main class="gallery" id="gallery"></main>
+<p class="empty" id="emptyState">No frames in this category — try another.</p>
+
+<footer>
+  <span>Field Notes — a self-contained gallery demo</span>
+  <span id="countLabel">20 frames</span>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-frame">
+    <span class="lb-index" id="lbIndex">01 / 20</span>
+    <button class="lb-close" id="lbClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lb-prev" id="lbPrev" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-next" id="lbNext" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div class="lb-caption">
+      <p class="num" id="lbNum"></p>
+      <p class="title" id="lbTitle"></p>
+      <p class="cat" id="lbCat"></p>
+    </div>
+  </div>
+</div>
+
+<script src="image.js"></script>
+</body>
+</html>
